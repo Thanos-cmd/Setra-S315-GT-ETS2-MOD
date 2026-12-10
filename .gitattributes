@@ -1,0 +1,34 @@
+# Keep text files consistent across platforms.
+* text=auto
+*.md text eol=lf
+*.sii text eol=lf
+*.sui text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+
+*.gltf text eol=lf
+*.obj text eol=lf
+*.mtl text eol=lf
+
+# These formats are binary; avoid meaningless line-based diffs.
+*.blend binary
+*.blend1 binary
+*.blend2 binary
+*.fbx binary
+*.glb binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.dds binary
+*.psd binary
+*.tif binary
+*.tiff binary
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.flac binary
+*.scs binary
+*.zip binary

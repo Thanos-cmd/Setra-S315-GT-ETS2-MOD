@@ -1,0 +1,27 @@
+# Blender backups and autosaves
+*.blend1
+*.blend2
+*.blend@
+
+# Local Python tooling and test output
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor and operating-system noise
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local exports and temporary build output
+/build/
+/ets2_mod/build/
+
+# Private reference material must stay local by default.
+/references/private/**
+!/references/private/.gitkeep
+!/references/private/.gitignore
