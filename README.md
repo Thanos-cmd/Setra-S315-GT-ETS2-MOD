@@ -64,22 +64,6 @@ The project is currently in its research and initial modelling stage. No playabl
 - Community collaboration.
 - Respect for the original vehicle.
 
-## Contributing
-
-Contributions are welcome as the project develops.
-
-Potential areas of contribution include:
-
-- 3D modelling
-- Texturing
-- Technical research
-- ETS2 mod development
-- Sound design
-- Documentation
-- Testing
-
-Please open an issue before submitting major changes.
-
 ## Disclaimer
 
 Project Setra is an unofficial fan-made modification and is not affiliated with, endorsed by, or sponsored by Setra, Daimler Buses or SCS Software.
